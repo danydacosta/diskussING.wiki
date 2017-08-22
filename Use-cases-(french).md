@@ -9,7 +9,7 @@
 |             Postconditions | La page principale s'affiche.                                                                    |
 |          Scénario nominal: | 1. L’utilisateur a spécifié son nom d’utilisateur ainsi que l’adresse du serveur.                |
 |                            | 2. L’utilisateur clique sur le bouton se connecter.                                                         |
-|                            | 3. Le système envoie une requête au serveur.                                                     |
+|                            | 3. Le système envoie une requête de connexion au serveur.                                                     |
 |                            | 4. Le serveur répond avec les informations de l'utilisateur.                                     |
 |                            | 5. Le système enregistre ces informations.                                                       |
 | Scénario(s) alternatif(s): | 2.1 L’adresse du serveur est incorrecte; affichage d'un message d'erreur.                        |
@@ -27,7 +27,7 @@
 |             Préconditions: | L’utilisateur s’est connecté.                                                                                    |
 |             Postconditions | Le chat s’affiche, l’élément dans la liste latéral se met à jour.                                                |
 |          Scénario nominal: | 1. L’utilisateur clique sur le salon grâce à la liste latérale des salons disponibles                            |
-|                            | 2. Le système envoie une requête au serveur contenant les données de l'utilisateur ainsi que du salon.           |
+|                            | 2. Le système envoie une requête d'adhésion au salon au serveur contenant les données de l'utilisateur ainsi que du salon.           |
 |                            | 3. Le serveur retourne les informations du salon rejoint ainsi que la liste des utilisateur connectés à celui-ci |
 |                            | 4. Le système met à jour la barre latérale des salons.                                                           |
 |                            | 5. Le système affiche la page de chat.                                                                           |
