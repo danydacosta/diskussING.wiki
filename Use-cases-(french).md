@@ -51,7 +51,7 @@
 |                            | 3. Le serveur retourne une confirmation de réception ainsi que le message envoyé.                |
 |                            | 4. Le système ajoute le message envoyé dans le chat.                                             |
 | Scénario(s) alternatif(s): | Aucun                                                                                  |
-|                    Statut: | WIP                                                                                              |
+|                    Statut: | OK                                                                                              |
 |                    Auteur: | Dany Oliveira da Costa                                                                           |
 |               Date/Version | 22.08.2017                                                                                       |
 
@@ -69,7 +69,7 @@
 |                            | 3. Le serveur retourne une confirmation de réception ainsi que le salon quitté.                 |
 |                            | 4. Le système met à jour la liste latérale des salons et ferme le chat.                         |
 | Scénario(s) alternatif(s): | Aucun                                                                                           |
-|                    Statut: | WIP                                                                                             |
+|                    Statut: | OK                                                                                             |
 |                    Auteur: | Dany Oliveira da Costa                                                                          |
 |               Date/Version | 22.08.2017                                                                                      |
 
@@ -89,7 +89,7 @@
 |                            | 5. Le serveur retourne une confirmation de réception pour chaque champ modifié.                                                           |
 |                            | 6. Le système ferme le formulaire, met à jour la barre latérale des serveur et affiche la page de chat.                                   |
 | Scénario(s) alternatif(s): | Aucun                                                                                  |
-|                    Statut: | WIP                                                                                                                                       |
+|                    Statut: | OK                                                                                                                                       |
 |                    Auteur: | Dany Oliveira da Costa                                                                                                                    |
 |               Date/Version | 22.08.2017                                                                                                                                |
 
@@ -98,17 +98,17 @@
 |                        ID: | 6                                                                                                                                |
 |---------------------------:|----------------------------------------------------------------------------------------------------------------------------------|
 |                     Titre: | Modifie salon                                                                                                                    |
-|               Description: | L’utilisateur peut modifier le salon auquel il est propriétaire.                                                                 |
-|          Acteur principal: | L’utilisateur                                                                                                                    |
-|             Préconditions: | L'utilisateur a remplit tous les champs                                                                                          |
-|             Postconditions | La fenêtre se ferme, la barre latérale des salons se met à jour.                                                                 |
-|          Scénario nominal: | 1. L’utilisateur saisit les informations relatives au salon (title, description, keepChannel, owner).                            |
+|               Description: | Le propriétaire d'un salon peut modifier les informations de son salon.                                                                 |
+|          Acteur principal: | Le propriétaire                                                                                                                    |
+|             Préconditions: | Le propriétaire a remplit tous les champs                                                                                          |
+|             Postconditions | Le formulaire se ferme, la barre latérale des salons se met à jour.                                                                 |
+|          Scénario nominal: | 1. Le propriétaire saisit les informations relatives au salon (title, description, keepChannel, owner).                            |
 |                            | 2. Pour chaque champ, le système envoie une requête de modification au serveur contenant les informations précédemment remplies. |
 |                            | 3. Pour chaque champs, le serveur retourne un message de confirmation.                                                           |
 |                            | 4. Le système ferme le formulaire.                                                                                               |
 |                            | 5. Le système met à jour la barre latérale des salons.                                                                           |
 | Scénario(s) alternatif(s): | Aucun                                                                                                                            |
-|                    Statut: | WIP                                                                                                                              |
+|                    Statut: | OK                                                                                                                              |
 |                    Auteur: | Dany Oliveira da Costa                                                                                                           |
 |               Date/Version | 22.08.2017                                                                                                                       |
 
@@ -124,10 +124,8 @@
 |          Scénario nominal: | 1. L’utilisateur clique sur le bouton de déconnexion                                                                                  |
 |                            | 2. Le système envoie une requête de déconnexion au serveur.                                                                           |
 |                            | 3. Le serveur retourne un message de confirmation.                                                                                    |
-|                            | 4. Pour chaque salons rejoint, le système envoie une requête de sortie contenant le GUID de l'utilisateur et le nom du salon rejoint. |
-|                            | 5. Le serveur retourne une confirmation pour chaque requête envoyée.                                                                  |
 |                            | 6. Le système affiche la page de connexion.                                                                                           |
 | Scénario(s) alternatif(s): | Aucun                                                                                                                                 |
-|                    Statut: | WIP                                                                                                                                   |
+|                    Statut: | OK                                                                                                                                   |
 |                    Auteur: | Dany Oliveira da Costa                                                                                                                |
 |               Date/Version | 22.08.2017                                                                                                                            |
