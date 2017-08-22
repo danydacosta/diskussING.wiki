@@ -28,11 +28,11 @@
 |                    Auteur: | Dany Oliveira da Costa                                                                                     |
 |               Date/Version | 22.08.2017                                                                                                 |
 
-### Envoi message
+### Envoie message
 
 |                        ID: | 3                                                                                                           |
 |---------------------------:|-------------------------------------------------------------------------------------------------------------|
-|                     Titre: | Envoi message                                                                                               |
+|                     Titre: | Envoie message                                                                                               |
 |               Description: | L’utilisateur envoie un message dans un chat (privé,ou publique)                                            |
 |          Acteur principal: | L’utilisateur                                                                                               |
 |             Préconditions: | L’utilisateur est entré dans le salon (chat publique). L’utilisateur a initié une conversation (chat privé) |
