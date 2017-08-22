@@ -1,37 +1,37 @@
 ### Se connecte
 
-|                        ID: | 1                                                                                 |
-|---------------------------:|-----------------------------------------------------------------------------------|
-|                     Titre: | Se connecte                                                                       |
-|               Description: | 1. L’utilisateur a spécifié son nom d’utilisateur ainsi que l’adresse du serveur. |
-|                            | 2. Il clique sur le bouton se connecter.                                          |
-|                            | 3. Le système envoie une requête au serveur.                                      |
-|                            | 4. Le serveur répond avec les informations de l'utilisateur.                      |
-|                            | 5. Le système enregistre ces informations.                                        |
-|          Acteur principal: | L’utilisateur                                                                     |
-|             Préconditions: | Aucune                                                                            |
-|             Postconditions | L’utilisateur accède à la page principale.                                        |
-|          Scénario nominal: | L’utilisateur a spécifié son nom d’utilisateur et l'adresse du serveur.           |
-| Scénario(s) alternatif(s): | L’utilisateur n’a pas spécifié tous les champs.                                   |
-|                    Statut: | WIP                                                                               |
-|                    Auteur: | Dany Oliveira da Costa                                                            |
-|               Date/Version | 22.08.2017                                                                        |
+|                        ID: | 1                                                                                                |
+|---------------------------:|--------------------------------------------------------------------------------------------------|
+|                     Titre: | Se connecte                                                                                      |
+|               Description: | L'utilisateur remplit le formulaire (adresse, nom) et se connecte grâce au bouton de validation. |
+|          Acteur principal: | L’utilisateur                                                                                    |
+|             Préconditions: | Aucune                                                                                           |
+|             Postconditions | La page principale s'affiche.                                                                    |
+|          Scénario nominal: | 1. L’utilisateur a spécifié son nom d’utilisateur ainsi que l’adresse du serveur.                |
+|                            | 2. L’utilisateur clique sur le bouton se connecter.                                                         |
+|                            | 3. Le système envoie une requête au serveur.                                                     |
+|                            | 4. Le serveur répond avec les informations de l'utilisateur.                                     |
+|                            | 5. Le système enregistre ces informations.                                                       |
+| Scénario(s) alternatif(s): | 2.1 L’adresse du serveur est incorrecte; affichage d'un message d'erreur.                        |
+|                    Statut: | WIP                                                                                              |
+|                    Auteur: | Dany Oliveira da Costa                                                                           |
+|               Date/Version | 22.08.2017                                                                                       |
 
 ### Entre dans salon
 
 |                        ID: | 2                                                                                                                |
 |---------------------------:|------------------------------------------------------------------------------------------------------------------|
 |                     Titre: | Entre dans salon                                                                                                 |
-|               Description: | 1. L’utilisateur clique sur  le salon grâce à la liste latérale des salons disponibles                           |
+|               Description: | L’utilisateur entre dans un salon existant                                                                       |
+|          Acteur principal: | L’utilisateur                                                                                                    |
+|             Préconditions: | L’utilisateur s’est connecté.                                                                                    |
+|             Postconditions | Le chat s’affiche, l’élément dans la liste latéral se met à jour.                                                |
+|          Scénario nominal: | 1. L’utilisateur clique sur le salon grâce à la liste latérale des salons disponibles                            |
 |                            | 2. Le système envoie une requête au serveur contenant les données de l'utilisateur ainsi que du salon.           |
 |                            | 3. Le serveur retourne les informations du salon rejoint ainsi que la liste des utilisateur connectés à celui-ci |
 |                            | 4. Le système met à jour la barre latérale des salons.                                                           |
 |                            | 5. Le système affiche la page de chat.                                                                           |
-|          Acteur principal: | L’utilisateur                                                                                                    |
-|             Préconditions: | L’utilisateur s’est connecté.                                                                                    |
-|             Postconditions | Le chat s’affiche, l’élément dans la liste latéral se met à jour.                                                |
-|          Scénario nominal: | L’utilisateur entre dans un salon existant                                                                       |
-| Scénario(s) alternatif(s): | L’utilisateur entre dans un salon qui n’existe plus.                                                             |
+| Scénario(s) alternatif(s): | 2.1. L’utilisateur entre dans un salon qui n’existe plus; affichage d'un message d'erreur                        |
 |                    Statut: | WIP                                                                                                              |
 |                    Auteur: | Dany Oliveira da Costa                                                                                           |
 |               Date/Version | 22.08.2017                                                                                                       |
