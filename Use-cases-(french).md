@@ -3,7 +3,12 @@
 |                        ID: | 1                                                                                                           |
 |---------------------------:|-------------------------------------------------------------------------------------------------------------|
 |                     Titre: | Se connecte                                                                                                 |
-|               Description: | L’utilisateur a spécifié son nom d’utilisateur ainsi que l’adresse du serveur, il se connecte avec ceux-ci. |
+|               Description: | 1. L’utilisateur a spécifié son nom d’utilisateur ainsi que l’adresse du serveur.
+                               2. Il clique sur le bouton se connecter.
+                               3. Le système envoie une requête au serveur.
+                               4. Le serveur répond avec les informations de l'utilisateur.
+                               5. Le système enregistre ces informations.
+ |
 |          Acteur principal: | L’utilisateur                                                                                               |
 |             Préconditions: | Aucune                                                                                                      |
 |             Postconditions | L’utilisateur accède à la page principale.                                                                  |
