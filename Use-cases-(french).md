@@ -13,7 +13,7 @@
 |                            | 4. Le serveur répond avec les informations de l'utilisateur.                                     |
 |                            | 5. Le système enregistre ces informations.                                                       |
 | Scénario(s) alternatif(s): | 2.1 L’adresse du serveur est incorrecte; affichage d'un message d'erreur.                        |
-|                    Statut: | WIP                                                                                              |
+|                    Statut: | OK                                                                                      |
 |                    Auteur: | Dany Oliveira da Costa                                                                           |
 |               Date/Version | 22.08.2017                                                                                       |
 
@@ -32,39 +32,45 @@
 |                            | 4. Le système met à jour la barre latérale des salons.                                                           |
 |                            | 5. Le système affiche la page de chat.                                                                           |
 | Scénario(s) alternatif(s): | 2.1. L’utilisateur entre dans un salon qui n’existe plus; affichage d'un message d'erreur                        |
-|                    Statut: | WIP                                                                                                              |
+|                    Statut: | OK                                                                                     |
 |                    Auteur: | Dany Oliveira da Costa                                                                                           |
 |               Date/Version | 22.08.2017                                                                                                       |
 
 ### Envoie message
 
-|                        ID: | 3                                                                                                           |
-|---------------------------:|-------------------------------------------------------------------------------------------------------------|
-|                     Titre: | Envoie message                                                                                               |
-|               Description: | L’utilisateur envoie un message dans un chat (privé ou publique)                                            |
-|          Acteur principal: | L’utilisateur                                                                                               |
-|             Préconditions: | L’utilisateur est entré dans le salon (chat publique). L’utilisateur a initié une conversation (chat privé) |
-|             Postconditions | Le message s’affiche dans le chat.                                                                          |
-|          Scénario nominal: | Le message s’affiche dans le chat.                                                                          |
-| Scénario(s) alternatif(s): | L’utilisateur n’a pas saisi de message.                                                                     |
-|                    Statut: | WIP                                                                                                         |
-|                    Auteur: | Dany Oliveira da Costa                                                                                      |
-|               Date/Version | 22.08.2017                                                                                                  |
+|                        ID: | 3                                                                                                |
+|---------------------------:|--------------------------------------------------------------------------------------------------|
+|                     Titre: | Envoie message                                                                                   |
+|               Description: | L’utilisateur envoie un message dans un chat.                                                    |
+|          Acteur principal: | L’utilisateur                                                                                    |
+|             Préconditions: | L’utilisateur est entré dans un salon.                                                           |
+|             Postconditions | Le message s’affiche dans le chat.                                                               |
+|          Scénario nominal: | 1. L’utilisateur saisit son message dans la zone de saisie et l'envoie (touche enter ou bouton). |
+|                            | 2. Le système envoie une requête au serveur contenant le message, le salon ainsi que le GUID.    |
+|                            | 3. Le serveur retourne une confirmation de réception ainsi que le message envoyé.                |
+|                            | 4. Le système ajoute le message envoyé dans le chat.                                             |
+| Scénario(s) alternatif(s): | 1.1. L’utilisateur n'a pas saisit de message; le message ne s'envoie pas.                        |
+|                    Statut: | WIP                                                                                              |
+|                    Auteur: | Dany Oliveira da Costa                                                                           |
+|               Date/Version | 22.08.2017                                                                                       |
 
 ### Sort d'un salon
 
-|                        ID: | 4                                                                      |
-|---------------------------:|------------------------------------------------------------------------|
-|                     Titre: | Sort d'un salon                                                          |
-|               Description: | L’utilisateur sort d'un salon.                                           |
-|          Acteur principal: | L’utilisateur                                                          |
-|             Préconditions: | L’utilisateur est entré dans un salon.                                 |
-|             Postconditions | Le chat se ferme, l’élément salon dans la liste latérale se met à jour. |
-|          Scénario nominal: | L’utilisateur sort du salon en utilisant le bouton situé sur la liste latérale.                      |
-| Scénario(s) alternatif(s): | Aucun                  |
-|                    Statut: | WIP                                                                    |
-|                    Auteur: | Dany Oliveira da Costa                                                 |
-|               Date/Version | 22.08.2017                                                             |
+|                        ID: | 4                                                                                               |
+|---------------------------:|-------------------------------------------------------------------------------------------------|
+|                     Titre: | Sort d'un salon                                                                                 |
+|               Description: | L’utilisateur sort d'un salon auquel il est connecté                                            |
+|          Acteur principal: | L’utilisateur                                                                                   |
+|             Préconditions: | L’utilisateur est entré dans un salon.                                                          |
+|             Postconditions | Le chat se ferme, l’élément salon dans la liste latérale se met à jour.                         |
+|          Scénario nominal: | 1. L’utilisateur sort du salon en utilisant le bouton situé sur la liste latérale.              |
+|                            | 2. Le système envoie une requête au serveur contenant le GUID ainsi que le nom du salon quitté. |
+|                            | 3. Le serveur retourne une confirmation de réception ainsi que le salon quitté.                 |
+|                            | 4. Le système met à jour la liste latérale des salons et ferme le chat.                         |
+| Scénario(s) alternatif(s): | Aucun                                                                                           |
+|                    Statut: | WIP                                                                                             |
+|                    Auteur: | Dany Oliveira da Costa                                                                          |
+|               Date/Version | 22.08.2017                                                                                      |
 
 ### Crée salon
 
