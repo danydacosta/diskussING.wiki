@@ -11,7 +11,8 @@
 |                            | 2. L’utilisateur clique sur le bouton se connecter.                                                         |
 |                            | 3. Le système envoie une requête de connexion au serveur.                                                     |
 |                            | 4. Le serveur répond avec les informations de l'utilisateur.                                     |
-|                            | 5. Le système enregistre ces informations.                                                       |
+|                            | 5. Le système enregistre ces informations.                                             |
+|                            | 6. Le système met à jour la liste latérale des salons.                                                   |
 | Scénario(s) alternatif(s): | 2.1 L’adresse du serveur est incorrecte; affichage d'un message d'erreur.                        |
 |                    Statut: | OK                                                                                      |
 |                    Auteur: | Dany Oliveira da Costa                                                                           |
