@@ -18,12 +18,12 @@
 |                        ID: | 2                                                                                                          |
 |---------------------------:|------------------------------------------------------------------------------------------------------------|
 |                     Titre: | Entre dans salon                                                                                           |
-|               Description: | L’utilisateur entre dans un salon, le chat s’affiche,,l’élément salon dans la liste latéral se met à jour. |
+|               Description: | L’utilisateur entre dans un salon grâce à la liste latérale des salons disponibles. Le chat s’affiche, l’élément salon dans la liste latéral se met à jour. |
 |          Acteur principal: | L’utilisateur                                                                                              |
 |             Préconditions: | L’utilisateur s’est connecté.                                                                              |
-|             Postconditions | le chat s’affiche, l’élément dans la liste latéral,se met à jour                                           |
-|          Scénario nominal: | L’utilisateur,entre dans un salon existant                                                                 |
-| Scénario(s) alternatif(s): | L’utilisateur,entre dans un salon qui n’existe plus                                                        |
+|             Postconditions | Le chat s’affiche, l’élément dans la liste latéral se met à jour                                           |
+|          Scénario nominal: | L’utilisateur entre dans un salon existant                                                                 |
+| Scénario(s) alternatif(s): | L’utilisateur entre dans un salon qui n’existe plus                                                        |
 |                    Statut: | WIP                                                                                                        |
 |                    Auteur: | Dany Oliveira da Costa                                                                                     |
 |               Date/Version | 22.08.2017                                                                                                 |
@@ -33,7 +33,7 @@
 |                        ID: | 3                                                                                                           |
 |---------------------------:|-------------------------------------------------------------------------------------------------------------|
 |                     Titre: | Envoie message                                                                                               |
-|               Description: | L’utilisateur envoie un message dans un chat (privé,ou publique)                                            |
+|               Description: | L’utilisateur envoie un message dans un chat (privé ou publique)                                            |
 |          Acteur principal: | L’utilisateur                                                                                               |
 |             Préconditions: | L’utilisateur est entré dans le salon (chat publique). L’utilisateur a initié une conversation (chat privé) |
 |             Postconditions | Le message s’affiche dans le chat.                                                                          |
@@ -43,17 +43,17 @@
 |                    Auteur: | Dany Oliveira da Costa                                                                                      |
 |               Date/Version | 22.08.2017                                                                                                  |
 
-### Sort du salon
+### Sort d'un salon
 
 |                        ID: | 4                                                                      |
 |---------------------------:|------------------------------------------------------------------------|
-|                     Titre: | Sort du salon                                                          |
-|               Description: | L’utilisateur sort du salon.                                           |
+|                     Titre: | Sort d'un salon                                                          |
+|               Description: | L’utilisateur sort d'un salon.                                           |
 |          Acteur principal: | L’utilisateur                                                          |
 |             Préconditions: | L’utilisateur est entré dans un salon.                                 |
-|             Postconditions | Le chat se ferme, l’élément salon dans la liste,latéral se met à jour. |
-|          Scénario nominal: | L’utilisateur a saisi des messages dans le salon.                      |
-| Scénario(s) alternatif(s): | L’utilisateur n’a pas saisi de message dans le salon.                  |
+|             Postconditions | Le chat se ferme, l’élément salon dans la liste latérale se met à jour. |
+|          Scénario nominal: | L’utilisateur sort du salon en utilisant le bouton situé sur la liste latérale.                      |
+| Scénario(s) alternatif(s): | Aucun                  |
 |                    Statut: | WIP                                                                    |
 |                    Auteur: | Dany Oliveira da Costa                                                 |
 |               Date/Version | 22.08.2017                                                             |
@@ -80,7 +80,7 @@
 |                     Titre: | Affiche informations salon                                                          |
 |               Description: | L’utilisateur affiche les informations du salon qu’il a précédemment rejoint.       |
 |          Acteur principal: | L’utilisateur                                                                       |
-|             Préconditions: | L’utilisateur est connecté                                                          |
+|             Préconditions: | L’utilisateur a rejoint un salon.                                                        |
 |             Postconditions | Une fenêtre affichant les informations s’ouvre.                                     |
 |          Scénario nominal: | L’utilisateur a rejoint un salon et souhaite afficher les informations de celui-ci. |
 | Scénario(s) alternatif(s): | Le salon n’existe plus                                                              |
