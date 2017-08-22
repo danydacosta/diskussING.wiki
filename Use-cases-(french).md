@@ -74,18 +74,23 @@
 
 ### Crée salon
 
-|                        ID: | 5                                                                                                                                          |
-|---------------------------:|--------------------------------------------------------------------------------------------------------------------------------------------|
-|                     Titre: | Crée salon                                                                                                                                 |
-|               Description: | L’utilisateur saisit les informations relatives au salon et y est automatiquement connecté.                                                |
-|          Acteur principal: | L’utilisateur                                                                                                                              |
-|             Préconditions: | L’utilisateur est connecté à un serveur.                                                                                                   |
-|             Postconditions | L’utilisateur rejoint son nouveau salon, le chat s’affiche, la liste latérale d’éléments salons se met à jour.                             |
-|          Scénario nominal: | Une fenêtre avec un formulaire s’ouvre et l’utilisateur remplit les champs en spécifiant les paramètres (title, description, keepChannel). |
-| Scénario(s) alternatif(s): | L’utilisateur ne spécifie pas les paramètres ou seulement quelques-uns                                                                     |
-|                    Statut: | WIP                                                                                                                                        |
-|                    Auteur: | Dany Oliveira da Costa                                                                                                                     |
-|               Date/Version | 22.08.2017                                                                                                                                 |
+|                        ID: | 5                                                                                                                                         |
+|---------------------------:|-------------------------------------------------------------------------------------------------------------------------------------------|
+|                     Titre: | Crée salon                                                                                                                                |
+|               Description: | L’utilisateur saisit les informations relatives au salon et y est automatiquement connecté.                                               |
+|          Acteur principal: | L’utilisateur                                                                                                                             |
+|             Préconditions: | L’utilisateur est connecté au serveur.                                                                                                    |
+|             Postconditions | Le chat s’affiche, la liste latérale d’éléments salons se met à jour.                                                                     |
+|          Scénario nominal: | 1. L’utilisateur saisit les informations relatives au serveur (title, description, keepChannel).                                          |
+|                            | 2. Le système envoie une requête d'admission au serveur contenant le GUID de l'utilisateur ainsi que le nom du salon précédemment saisit. |
+|                            | 3. Le serveur retourne le salon fraichement créé ainsi que la liste des utilisateurs.                                                     |
+|                            | 4. Pour chaque champs, le système envoie une requête de modification au serveur contenant les informations précédemment remplies.         |
+|                            | 5. Le serveur retourne une confirmation de réception pour chaque champ modifié.                                                           |
+|                            | 6. Le système ferme le formulaire, met à jour la barre latérale des serveur et affiche la page de chat.                                   |
+| Scénario(s) alternatif(s): | Aucun                                                                                                                                     |
+|                    Statut: | WIP                                                                                                                                       |
+|                    Auteur: | Dany Oliveira da Costa                                                                                                                    |
+|               Date/Version | 22.08.2017                                                                                                                                |
 
 ### Affiche informations salon
 
