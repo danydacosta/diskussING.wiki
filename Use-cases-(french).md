@@ -1,0 +1,149 @@
+### Se connecte
+
+|                        ID: | 1                                                                                                           |
+|---------------------------:|-------------------------------------------------------------------------------------------------------------|
+|                     Titre: | Se connecte                                                                                                 |
+|               Description: | L’utilisateur a spécifié son nom d’utilisateur ainsi que l’adresse du serveur, il se connecte avec ceux-ci. |
+|          Acteur principal: | L’utilisateur                                                                                               |
+|             Préconditions: | Aucune                                                                                                      |
+|             Postconditions | L’utilisateur accède à la page principale.                                                                  |
+|          Scénario nominal: | L’utilisateur a spécifié son nom d’utilisateur.                                                             |
+| Scénario(s) alternatif(s): | L’utilisateur n’a pas spécifié son nom d’utilisateur.                                                       |
+|                    Statut: | WIP                                                                                                         |
+|                    Auteur: | Dany Oliveira da Costa                                                                                      |
+|               Date/Version | 22.08.2017                                                                                                  |
+
+### Entre dans salon
+
+|                        ID: | 2                                                                                                          |
+|---------------------------:|------------------------------------------------------------------------------------------------------------|
+|                     Titre: | Entre dans salon                                                                                           |
+|               Description: | L’utilisateur entre dans un salon, le chat s’affiche,,l’élément salon dans la liste latéral se met à jour. |
+|          Acteur principal: | L’utilisateur                                                                                              |
+|             Préconditions: | L’utilisateur s’est connecté.                                                                              |
+|             Postconditions | le chat s’affiche, l’élément dans la liste latéral,se met à jour                                           |
+|          Scénario nominal: | L’utilisateur,entre dans un salon existant                                                                 |
+| Scénario(s) alternatif(s): | L’utilisateur,entre dans un salon qui n’existe plus                                                        |
+|                    Statut: | WIP                                                                                                        |
+|                    Auteur: | Dany Oliveira da Costa                                                                                     |
+|               Date/Version | 22.08.2017                                                                                                 |
+
+### Envoi message
+
+|                        ID: | 3                                                                                                           |
+|---------------------------:|-------------------------------------------------------------------------------------------------------------|
+|                     Titre: | Envoi message                                                                                               |
+|               Description: | L’utilisateur envoie un message dans un chat (privé,ou publique)                                            |
+|          Acteur principal: | L’utilisateur                                                                                               |
+|             Préconditions: | L’utilisateur est entré dans le salon (chat publique). L’utilisateur a initié une conversation (chat privé) |
+|             Postconditions | Le message s’affiche dans le chat.                                                                          |
+|          Scénario nominal: | Le message s’affiche dans le chat.                                                                          |
+| Scénario(s) alternatif(s): | L’utilisateur n’a pas saisi de message.                                                                     |
+|                    Statut: | WIP                                                                                                         |
+|                    Auteur: | Dany Oliveira da Costa                                                                                      |
+|               Date/Version | 22.08.2017                                                                                                  |
+
+### Sort du salon
+
+|                        ID: | 4                                                                      |
+|---------------------------:|------------------------------------------------------------------------|
+|                     Titre: | Sort du salon                                                          |
+|               Description: | L’utilisateur sort du salon.                                           |
+|          Acteur principal: | L’utilisateur                                                          |
+|             Préconditions: | L’utilisateur est entré dans un salon.                                 |
+|             Postconditions | Le chat se ferme, l’élément salon dans la liste,latéral se met à jour. |
+|          Scénario nominal: | L’utilisateur a saisi des messages dans le salon.                      |
+| Scénario(s) alternatif(s): | L’utilisateur n’a pas saisi de message dans le salon.                  |
+|                    Statut: | WIP                                                                    |
+|                    Auteur: | Dany Oliveira da Costa                                                 |
+|               Date/Version | 22.08.2017                                                             |
+
+### Crée salon
+
+|                        ID: | 5                                                                                                                                          |
+|---------------------------:|--------------------------------------------------------------------------------------------------------------------------------------------|
+|                     Titre: | Crée salon                                                                                                                                 |
+|               Description: | L’utilisateur saisit les informations relatives au salon et y est automatiquement connecté.                                                |
+|          Acteur principal: | L’utilisateur                                                                                                                              |
+|             Préconditions: | L’utilisateur est connecté à un serveur.                                                                                                   |
+|             Postconditions | L’utilisateur rejoint son nouveau salon, le chat s’affiche, la liste latérale d’éléments salons se met à jour.                             |
+|          Scénario nominal: | Une fenêtre avec un formulaire s’ouvre et l’utilisateur remplit les champs en spécifiant les paramètres (title, description, keepChannel). |
+| Scénario(s) alternatif(s): | L’utilisateur ne spécifie pas les paramètres ou seulement quelques-uns                                                                     |
+|                    Statut: | WIP                                                                                                                                        |
+|                    Auteur: | Dany Oliveira da Costa                                                                                                                     |
+|               Date/Version | 22.08.2017                                                                                                                                 |
+
+### Affiche informations salon
+
+|                        ID: | 6                                                                                   |
+|---------------------------:|-------------------------------------------------------------------------------------|
+|                     Titre: | Affiche informations salon                                                          |
+|               Description: | L’utilisateur affiche les informations du salon qu’il a précédemment rejoint.       |
+|          Acteur principal: | L’utilisateur                                                                       |
+|             Préconditions: | L’utilisateur est connecté                                                          |
+|             Postconditions | Une fenêtre affichant les informations s’ouvre.                                     |
+|          Scénario nominal: | L’utilisateur a rejoint un salon et souhaite afficher les informations de celui-ci. |
+| Scénario(s) alternatif(s): | Le salon n’existe plus                                                              |
+|                    Statut: | WIP                                                                                 |
+|                    Auteur: | Dany Oliveira da Costa                                                              |
+|               Date/Version | 22.08.2017                                                                          |
+
+### Modifie salon
+
+|                        ID: | 7                                                                                      |
+|---------------------------:|----------------------------------------------------------------------------------------|
+|                     Titre: | Modifie salon                                                                          |
+|               Description: | L’utilisateur peut modifier le salon auquel il est propriétaire.                       |
+|          Acteur principal: | L’utilisateur                                                                          |
+|             Préconditions: | Une fenêtre contenant un formulaire s’ouvre et l’utilisateur peut modifier les champs. |
+|             Postconditions | La fenêtre se ferme, les informations du salon ont été mises à jour.                   |
+|          Scénario nominal: | L’utilisateur modifie les paramètres du salon (description, KeepChannel, Owner).       |
+| Scénario(s) alternatif(s): | Tous les champs ne sont pas rempli.                                                    |
+|                    Statut: | WIP                                                                                    |
+|                    Auteur: | Dany Oliveira da Costa                                                                 |
+|               Date/Version | 22.08.2017                                                                             |
+
+### Lance conversation privée
+
+|                        ID: | 8                                                                                      |
+|---------------------------:|----------------------------------------------------------------------------------------|
+|                     Titre: | Lance conversation privée                                                              |
+|               Description: | L’utilisateur lance une conversation privée avec un autre utilisateur.                 |
+|          Acteur principal: | L’utilisateur                                                                          |
+|             Préconditions: | L’utilisateur est connecté                                                             |
+|             Postconditions | Un élément s’ajoute dans la liste latérale des conversation privée, le chat s’affiche. |
+|          Scénario nominal: | L’utilisateur cible est connecté                                                       |
+| Scénario(s) alternatif(s): | L’utilisateur cible est déconnecté                                                     |
+|                    Statut: | WIP                                                                                    |
+|                    Auteur: | Dany Oliveira da Costa                                                                 |
+|               Date/Version | 22.08.2017                                                                             |
+
+### Ferme conversation privée
+
+|                        ID: | 9                                                                                       |
+|---------------------------:|-----------------------------------------------------------------------------------------|
+|                     Titre: | Ferme conversation privée                                                               |
+|               Description: | L’utilisateur ferme une conversation privée avec un autre utilisateur.                  |
+|          Acteur principal: | L’utilisateur                                                                           |
+|             Préconditions: | L’utilisateur a initié une conversation privée                                          |
+|             Postconditions | L’élément se supprime dans la liste latérale des conversation privée, le chat se ferme. |
+|          Scénario nominal: | L’utilisateur ferme une conversation existante.                                         |
+| Scénario(s) alternatif(s): | Aucun                                                                                   |
+|                    Statut: | WIP                                                                                     |
+|                    Auteur: | Dany Oliveira da Costa                                                                  |
+|               Date/Version | 22.08.2017                                                                              |
+
+### Ferme fenêtre
+
+|                        ID: | 10                                                                             |
+|---------------------------:|--------------------------------------------------------------------------------|
+|                     Titre: | Ferme fenêtre                                                                  |
+|               Description: | L’utilisateur peut à tout moment fermer une fenêtre pop-up affichée à l’écran. |
+|          Acteur principal: | L’utilisateur                                                                  |
+|             Préconditions: | Une fenêtre pop-up est ouverte.                                                |
+|             Postconditions | La fenêtre pop-up se ferme.                                                    |
+|          Scénario nominal: | L’utilisateur une fenêtre pop-up affichée à l’écran.                           |
+| Scénario(s) alternatif(s): | Aucun                                                                          |
+|                    Statut: | WIP                                                                            |
+|                    Auteur: | Dany Oliveira da Costa                                                         |
+|               Date/Version | 22.08.2017                                                                     |
