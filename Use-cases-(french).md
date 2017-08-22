@@ -49,7 +49,7 @@
 |                            | 2. Le système envoie une requête au serveur contenant le message, le salon ainsi que le GUID.    |
 |                            | 3. Le serveur retourne une confirmation de réception ainsi que le message envoyé.                |
 |                            | 4. Le système ajoute le message envoyé dans le chat.                                             |
-| Scénario(s) alternatif(s): | 1.1. L’utilisateur n'a pas saisit de message; le message ne s'envoie pas.                        |
+| Scénario(s) alternatif(s): | Aucun                                                                                  |
 |                    Statut: | WIP                                                                                              |
 |                    Auteur: | Dany Oliveira da Costa                                                                           |
 |               Date/Version | 22.08.2017                                                                                       |
