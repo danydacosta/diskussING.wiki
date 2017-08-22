@@ -113,3 +113,20 @@
 
 ### Se déconnecte
 
+|                        ID: | 7                                                                                                                                     |
+|---------------------------:|---------------------------------------------------------------------------------------------------------------------------------------|
+|                     Titre: | Se déconnecte                                                                                                                         |
+|               Description: | L’utilisateur se déconnecte du serveur.                                                                                               |
+|          Acteur principal: | L’utilisateur                                                                                                                         |
+|             Préconditions: | L'utilisateur est connecté                                                                                                            |
+|             Postconditions | La page de connexion à un nouveau serveur s'affiche.                                                                                  |
+|          Scénario nominal: | 1. L’utilisateur clique sur le bouton de déconnexion                                                                                  |
+|                            | 2. Le système envoie une requête de déconnexion au serveur.                                                                           |
+|                            | 3. Le serveur retourne un message de confirmation.                                                                                    |
+|                            | 4. Pour chaque salons rejoint, le système envoie une requête de sortie contenant le GUID de l'utilisateur et le nom du salon rejoint. |
+|                            | 5. Le serveur retourne une confirmation pour chaque requête envoyée.                                                                  |
+|                            | 6. Le système affiche la page de connexion.                                                                                           |
+| Scénario(s) alternatif(s): | Aucun                                                                                                                                 |
+|                    Statut: | WIP                                                                                                                                   |
+|                    Auteur: | Dany Oliveira da Costa                                                                                                                |
+|               Date/Version | 22.08.2017                                                                                                                            |
