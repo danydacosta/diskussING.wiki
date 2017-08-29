@@ -13,7 +13,7 @@
             AddNotification(element.channel)
  
             <i>Write friendly message to inform concerned users</i>
-            Add in connectedUser.connectedChannels.messages: new Message("Server", "element.nick joins the channel", <br>            "element.time")
+            Add in connectedUser.connectedChannels.messages: new Message("Server", "element.nick joins the channel", "element.time")
             
          <b>case</b> 'channelMessage':
 
@@ -21,7 +21,7 @@
             AddNotification(element.channel)
  
             <i>Write friendly message to inform concerned users</i>
-            Add in connectedUser.connectedChannels.messages: new Message("element.nick", "element.message", <br>            "element.time")
+            Add in connectedUser.connectedChannels.messages: new Message("element.nick", "element.message", "element.time")
 
          <b>case</b> 'channelLeave':
 
@@ -29,7 +29,7 @@
             AddNotification(element.channel)
  
             <i>Write friendly message to inform concerned users</i>
-            Add in connectedUser.connectedChannels.messages: new Message("Server", "element.nick has left the<br>            channel", "element.time")
+            Add in connectedUser.connectedChannels.messages: new Message("Server", "element.nick has left the channel", "element.time")
 
          <b>case</b> 'channelOwner':
             
@@ -37,7 +37,7 @@
             AddNotification(element.channel)
  
             <i>Write friendly message to inform concerned users</i>
-            Add in connectedUser.connectedChannels.messages: new Message("Server", "Owner of the channel is now<br>            element.channel.nick", "element.time")
+            Add in connectedUser.connectedChannels.messages: new Message("Server", "Owner of the channel is now element.channel.nick", "element.time")
 
       <b>End switch</b>
    <b>End For</b>
