@@ -1,1 +1,1 @@
-![](https://previews.pdf-archive.com/2017/08/29/maquette/preview-maquette-1.jpg)
+![](https://previews.pdf-archive.com/2017/08/29/maquette-1/preview-maquette-1-1.jpg)
