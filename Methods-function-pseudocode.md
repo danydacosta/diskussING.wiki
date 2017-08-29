@@ -1,24 +1,55 @@
 ## FetchNotices
 
-```
-Function FetchNotices()
+<pre>
+<b>Function</b> FetchNotices()
    result = Request(FetchNotices)
    array = JSON.Decode(result)
 
-   For each element in array
-      switch(element.type)
-         case 'channelJoin':
-            Add in notices.channelJoin array element
+   <b>For each</b> element in array
+      <b>switch</b>(element.type)
+         <b>case</b> 'channelJoin':
 
-         case 'channelMessage':
-            Add in notices.channelMessage array element
+            <i>Add the notification label in hided channels</i>
+            AddNotification(element.channel)
+ 
+            <i>Write friendly message to inform concerned users</i>
+            Add in connectedUser.connectedChannels.messages: new Message("Server", "element.nick joins the channel", <br>            "element.time")
+            
+         <b>case</b> 'channelMessage':
 
-         case 'channelLeave':
-            Add in notices.channelLeave array element
+            <i>Add the notification label in hided channels</i>
+            AddNotification(element.channel)
+ 
+            <i>Write friendly message to inform concerned users</i>
+            Add in connectedUser.connectedChannels.messages: new Message("element.nick", "element.message", <br>            "element.time")
 
-         case 'channelOwner':
-            Add in notices.channelOwnerarray element
-      End switch
-   End For
-End function
-```
+         <b>case</b> 'channelLeave':
+
+            <i>Add the notification label in hided channels</i>
+            AddNotification(element.channel)
+ 
+            <i>Write friendly message to inform concerned users</i>
+            Add in connectedUser.connectedChannels.messages: new Message("Server", "element.nick has left the<br>            channel", "element.time")
+
+         <b>case</b> 'channelOwner':
+            
+            <i>Add the notification label in hided channels</i>
+            AddNotification(element.channel)
+ 
+            <i>Write friendly message to inform concerned users</i>
+            Add in connectedUser.connectedChannels.messages: new Message("Server", "Owner of the channel is now<br>            element.channel.nick", "element.time")
+
+      <b>End switch</b>
+   <b>End For</b>
+<b>End function</b>
+</pre>
+
+## AddNotification
+
+<pre>
+   <b>Function</b> AddNotification(channel)
+      <b>If</b> not connectedUser.connectedChannels.channel.isCurrentChannel
+         Increment isCurrentChannel
+      <b>End if</b>
+   <b>End function</b>
+</pre>
