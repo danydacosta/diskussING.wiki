@@ -1,0 +1,1 @@
+![](https://previews.fichier-pdf.fr/2017/08/29/diagramme-de-classe/preview-diagramme-de-classe-1.jpg)
