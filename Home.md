@@ -4,3 +4,4 @@ Below will be detailed all the informations about the diskussING project.
 - [Planning](https://framacalc.org/Planning_diskussING.html) (french)
 - [Class diagram](https://github.com/danydacosta/diskussING/wiki/Class-diagram)
 - [Model](https://github.com/danydacosta/diskussING/wiki/Model)
+- [Methods/functions pseudocode](#) (french)
