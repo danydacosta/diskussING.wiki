@@ -124,7 +124,7 @@
 |          Scénario nominal: | 1. L’utilisateur clique sur le bouton de déconnexion                                                                                  |
 |                            | 2. Le système envoie une requête de déconnexion au serveur.                                                                           |
 |                            | 3. Le serveur retourne un message de confirmation.                                                                                    |
-|                            | 6. Le système affiche la page de connexion.                                                                                           |
+|                            | 4. Le système affiche la page de connexion.                                                                                           |
 | Scénario(s) alternatif(s): | Aucun                                                                                                                                 |
 |                    Statut: | OK                                                                                                                                   |
 |                    Auteur: | Dany Oliveira da Costa                                                                                                                |
