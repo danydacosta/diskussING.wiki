@@ -1,0 +1,1 @@
+![](https://previews.pdf-archive.com/2017/08/29/maquette/preview-maquette-1.jpg)
