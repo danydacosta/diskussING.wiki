@@ -47,9 +47,9 @@
 ## AddNotification
 
 <pre>
-   <b>Function</b> AddNotification(channel)
-      <b>If</b> not connectedUser.connectedChannels.channel.isCurrentChannel
-         Increment isCurrentChannel
-      <b>End if</b>
-   <b>End function</b>
+<b>Function</b> AddNotification(channel)
+   <b>If</b> not connectedUser.connectedChannels.channel.isCurrentChannel
+      Increment isCurrentChannel
+   <b>End if</b>
+<b>End function</b>
 </pre>
