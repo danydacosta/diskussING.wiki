@@ -9,7 +9,7 @@
       <b>switch</b>(element.type)
          <b>case</b> 'channelJoin':
 
-            <i>Add the notification label in hided channels</i>
+            <i>Add the <a href="https://github.com/danydacosta/diskussING/wiki/Methods-function-pseudocode#addnotification">notification</a> label in hided channels</i>
             AddNotification(element.channel)
  
             <i>Write friendly message to inform concerned users</i>
