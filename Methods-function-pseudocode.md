@@ -40,7 +40,7 @@
             Add in connectedUser.connectedChannels.messages: new Message("Server", "Owner of the channel is now element.channel.nick", "element.time")
 
       <b>End switch</b>
-   <b>End For</b>
+   <b>End For each</b>
 <b>End function</b>
 </pre>
 
@@ -48,9 +48,11 @@
 
 <pre>
 <b>Function</b> AddNotification(channel)
-   <b>If</b> not connectedUser.connectedChannels.channel.isCurrentChannel
-      Increment isCurrentChannel
-   <b>End if</b>
+   <b>For each</b> channel in connectedUser.connectedChannels
+      <b>If</b> not channel.isCurrentChannel
+         notifications + 1
+      <b>End if</b>
+   <b>End For each</b>
 <b>End function</b>
 </pre>
 
